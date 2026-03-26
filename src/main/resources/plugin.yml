@@ -1,0 +1,18 @@
+name: SpeedrunX
+version: '1.0-SNAPSHOT'
+main: org.example.speedrunX.speedrunX
+api-version: '1.21'
+description: Isolated speedrun instances with MySQL stat tracking
+softdepend: [PlaceholderAPI]
+
+commands:
+  speedrunX:
+    description: Start or manage a SpeedrunX run
+    usage: /speedrunX <solo|duo|trio|squad> [players...] [EASY|NORMAL|HARD]
+    permission: speedrunx.use
+    permission-message: "&c[SpeedrunX] You don't have permission to use this command."
+
+permissions:
+  speedrunx.use:
+    description: Allows players to create and join speedrun instances
+    default: op

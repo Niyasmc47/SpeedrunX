@@ -1,0 +1,19 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Config with real DB credentials (fill config.yml yourself)
+# config.yml is intentionally committed with placeholder creds

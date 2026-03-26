@@ -1,0 +1,86 @@
+# ─────────────────────────────────────────────
+#  SpeedrunX Configuration
+# ─────────────────────────────────────────────
+
+# Seconds of countdown before players are teleported into the run world
+countdown: 60
+
+# ── World Settings ─────────────────────────────
+world:
+  # 'random' generates a new random seed each run, or specify a fixed long
+  seed: random
+  environment: NORMAL
+  # Whether to broadcast the world seed to run participants
+  # Set to false to keep the seed hidden (blind run)
+  reveal_seed: false
+
+# ── Gameplay Rules ─────────────────────────────
+rules:
+  allow_nether: true
+  allow_end: true
+  keep_inventory: false
+  natural_regen: true
+  pvp: true
+
+# ── Hardcore Mode ──────────────────────────────
+hardcore:
+  # Master toggle
+  enabled: false
+  # Send dead players to spectator instead of normal respawn
+  eliminate_on_death: true
+  # End the ENTIRE run the moment any player dies
+  end_run_on_death: false
+
+# ── Team Settings ──────────────────────────────
+team:
+  # Allow players in the same run to damage each other
+  friendly_fire: false
+
+# ── Performance ────────────────────────────────
+performance:
+  # Maximum simultaneous active runs on this server
+  max_active_runs: 3
+  # Radius (blocks) of chunks to pre-generate during countdown
+  preload_radius: 300
+  # Seconds after run ends before the world folder is deleted
+  delete_world_after: 30
+
+# ── Database ───────────────────────────────────
+database:
+  host: localhost
+  port: 3306
+  database: speedrunx
+  username: root
+  password: changeme
+
+# ── PlaceholderAPI ─────────────────────────────
+# Requires PlaceholderAPI plugin to be installed on the server.
+# If PAPI is not installed the section below is ignored.
+placeholders:
+  # How often (in seconds) the DB cache is refreshed.
+  # Lower = more accurate but more DB queries.
+  cache_refresh_seconds: 60
+
+  # ── Available Placeholders ─────────────────────
+  # Copy-paste these into your hologram plugin lines.
+  #
+  # PER-PLAYER (shows stats for the player viewing the hologram)
+  #   %speedrunx_runs%          – total runs started
+  #   %speedrunx_wins%          – total runs won (dragon killed)
+  #   %speedrunx_deaths%        – total deaths across all runs
+  #   %speedrunx_fastest%       – personal best time  (e.g. "12m 34s")
+  #   %speedrunx_winrate%       – win rate percentage (e.g. "21%")
+  #
+  # GLOBAL LEADERBOARD (top 5 players by wins)
+  #   %speedrunx_top_1_name%    – #1 player name
+  #   %speedrunx_top_1_wins%    – #1 win count
+  #   %speedrunx_top_1_fastest% – #1 fastest time
+  #   %speedrunx_top_2_name%    – #2 player name
+  #   %speedrunx_top_2_wins%    – #2 win count
+  #   %speedrunx_top_2_fastest% – #2 fastest time
+  #   %speedrunx_top_3_name%    – (same pattern up to top_5)
+  #   %speedrunx_top_4_name%
+  #   %speedrunx_top_5_name%
+  #
+  # SERVER STATS
+  #   %speedrunx_active_runs%   – number of runs currently in progress
